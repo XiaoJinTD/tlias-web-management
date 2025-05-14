@@ -12,5 +12,6 @@ public class TliasWebManagementApplication {
     public static void main(String[] args) {
         SpringApplication.run(TliasWebManagementApplication.class, args);
         System.out.println("master分支修改了文件");
+        System.out.println("dev-chap02分支修改了文件");
     }
 }
