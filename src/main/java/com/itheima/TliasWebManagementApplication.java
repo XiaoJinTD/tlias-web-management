@@ -11,5 +11,6 @@ import org.springframework.boot.web.servlet.ServletComponentScan;
 public class TliasWebManagementApplication {
     public static void main(String[] args) {
         SpringApplication.run(TliasWebManagementApplication.class, args);
+        System.out.println("dev-chap02分支修改了文件");
     }
 }
